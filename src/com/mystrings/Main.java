@@ -1,6 +1,7 @@
 /**
  *  Java program to demonstrate method repeat() and trim() of String class.
  */
+
 package com.mystrings;
 
 /**
